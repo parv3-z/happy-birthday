@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Sobnam!</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Caveat:wght@600&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sideG" x1="0" x2="1"><stop offset="0" stop-color="#eed9bb"/><stop offset=".45" stop-color="#fbf1e1"/><stop offset="1" stop-color="#e3caa6"/></linearGradient>
+    <g id="cakeArt"></g>
+  </defs>
+</svg>
+<main>
+  <svg class="bunting" id="bunting" viewBox="0 0 320 46" aria-hidden="true"></svg>
+
+  <section id="s1">
+    <h1>Pop all the balloons</h1>
+    <p id="left">8 left</p>
+    <div class="field" id="field"></div>
+  </section>
+
+  <section id="s2" hidden>
+    <h1>Make a wish</h1>
+    <p>Then tap each candle to blow it out.</p>
+    <svg class="cake" viewBox="0 0 320 330" role="group" aria-label="Cake with five candles">
+      <ellipse cx="160" cy="216" rx="152" ry="76" fill="#fbf1e1" stroke="#d9b99a" stroke-width="3"/>
+      <ellipse cx="160" cy="232" rx="124" ry="44" fill="#5a0f1c" opacity=".16"/>
+      <use href="#cakeArt"/>
+      <g id="candles"></g>
+    </svg>
+  </section>
+
+  <section id="s3" hidden>
+    <h1>Happy birthday, Sobnam!</h1>
+    <p id="cutHint">Tap the knife to cut the cake.</p>
+    <svg class="cake" id="cake3" viewBox="0 0 320 330" role="group" aria-label="Birthday cake with a knife">
+      <defs>
+        <clipPath id="keep"><path clip-rule="evenodd" d="M-20 -20H340V350H-20Z M160 110L100 142.9V350H220V142.9Z"/></clipPath>
+        <clipPath id="take"><path d="M160 110L100 142.9V350H220V142.9Z"/></clipPath>
+      </defs>
+      <ellipse cx="160" cy="216" rx="152" ry="76" fill="#fbf1e1" stroke="#d9b99a" stroke-width="3"/>
+      <ellipse cx="160" cy="216" rx="132" ry="62" fill="none" stroke="#e9b8b3" stroke-width="2"/>
+      <ellipse cx="160" cy="232" rx="124" ry="44" fill="#5a0f1c" opacity=".16"/>
+      <g clip-path="url(#keep)"><use href="#cakeArt"/></g>
+      <g id="faces"></g>
+      <g id="slice"><g clip-path="url(#take)"><use href="#cakeArt"/></g></g>
+      <g id="lines" fill="none" stroke="#7d1224" stroke-width="2.5" stroke-linecap="round">
+        <path pathLength="1" d="M100 142.9L160 110"/><path pathLength="1" d="M220 142.9L160 110"/>
+      </g>
+      <g id="knife" tabindex="0" role="button" aria-label="Knife, tap to cut the cake" style="transform:translate(292px,100px)">
+        <g class="kbob">
+          <rect x="-16" y="-72" width="40" height="80" fill="transparent"/>
+          <path d="M0 0C-2 -10 -5 -22 -5 -38L9 -38L9 -4Z" fill="#eceae4" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+          <rect x="-5" y="-68" width="14" height="32" rx="4" fill="#7d1224"/>
+          <circle cx="2" cy="-60" r="1.8" fill="#e6c36a"/><circle cx="2" cy="-46" r="1.8" fill="#e6c36a"/>
+        </g>
+      </g>
+    </svg>
+    <div class="msg" id="msg" hidden>
+      <p>Dear Sobnam,</p>
+      <p>I hope today feels like the first bite of cake: sweet, warm, and exactly what you needed.</p>
+      <p>Thank you for being you. May this year bring you softer mornings, less dissertation stress, louder laughs, and every little thing you’re wishing for.</p>
+      <p class="sig">Happy birthday ♥</p>
+      <button class="btn" id="gift">A gift for you</button>
+    </div>
+  </section>
+  <section id="s4" hidden>
+    <h1 id="giftTitle">A little gift</h1>
+    <p id="giftHint">Tap the gift to open it.</p>
+    <button class="giftbox" id="giftbox" aria-label="Open the gift">
+      <svg viewBox="0 0 200 190" aria-hidden="true">
+        <ellipse cx="100" cy="182" rx="78" ry="7" fill="#5a0f1c" opacity=".18"/>
+        <rect x="30" y="96" width="140" height="84" rx="5" fill="#8c1428"/>
+        <rect x="90" y="96" width="20" height="84" fill="#fbf1e1"/>
+        <g class="lid">
+          <rect x="22" y="62" width="156" height="36" rx="7" fill="#a31d2e"/>
+          <rect x="90" y="62" width="20" height="36" fill="#fbf1e1"/>
+          <path d="M100 62C66 16 34 40 68 58C80 64 92 64 100 62Z" fill="#fbf1e1" stroke="#d9b99a" stroke-width="2"/>
+          <path d="M100 62C134 16 166 40 132 58C120 64 108 64 100 62Z" fill="#fbf1e1" stroke="#d9b99a" stroke-width="2"/>
+          <circle cx="100" cy="62" r="9" fill="#e9b8b3" stroke="#d9b99a" stroke-width="2"/>
+        </g>
+      </svg>
+    </button>
+    <div class="wall" id="wall" hidden>
+      <div class="carousel">
+        <div id="lightsWrap"></div>
+        <div class="track" id="track" tabindex="0" aria-label="Photo carousel, swipe or use the arrow keys"></div>
+        <div class="ctrl"><button class="nav" id="prev" aria-label="Previous photo">‹</button><div class="dots" id="dots"></div><button class="nav" id="next" aria-label="Next photo">›</button></div>
+      </div>
+      <p class="love">Happy birthday, Sobnam</p>
+    </div>
+  </section>
+</main>
+<canvas id="fx"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
